@@ -1,54 +1,60 @@
 
 import chromadb
 from sentence_transformers import SentenceTransformer
+from relevance_dataset import relevance_dataset
 
-# Step 1: Connect to ChromaDB
+# Connect to existing ChromaDB
 client = chromadb.PersistentClient(path="./chroma_db")
 collection = client.get_collection(name="alice_book")
 
-# Step 2: Load the same embedding model
+# Load embedding model
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
-# Step 3: Create a small evaluation dataset
-test_cases = [
-    {
-        "question": "Why was Alice curious about the White Rabbit?",
-        "relevant_chunk_ids": ["page_3_recursive_1"]
-    }
-]
+k = 3
 
-# Step 4: Set Top-K
-K = 5
+total_precision = 0
+total_recall = 0
 
-# Step 5: Evaluate retrieval
-for test in test_cases:
+print("\n===== RETRIEVAL EVALUATION =====")
 
-    question = test["question"]
-    relevant_ids = set(test["relevant_chunk_ids"])
+for question, relevant_ids in relevance_dataset.items():
 
     # Convert question into embedding
     question_embedding = model.encode(question).tolist()
 
-    # Retrieve top K chunks
+    # Retrieve Top-K chunks
     results = collection.query(
         query_embeddings=[question_embedding],
-        n_results=K
+        n_results=k
     )
 
     retrieved_ids = results["ids"][0]
 
     # Calculate relevant retrieved chunks
-    relevant_retrieved = set(retrieved_ids) & relevant_ids
+    relevant_retrieved = set(retrieved_ids) & set(relevant_ids)
 
     # Calculate Precision@K
-    precision = len(relevant_retrieved) / len(retrieved_ids)
+    precision = len(relevant_retrieved) / k
 
     # Calculate Recall@K
     recall = len(relevant_retrieved) / len(relevant_ids)
 
-    print("\n===== RETRIEVAL EVALUATION =====")
-    print("Question:", question)
-    print("Retrieved chunks:", retrieved_ids)
-    print("Relevant retrieved:", list(relevant_retrieved))
-    print("Precision@K:", round(precision, 2))
-    print("Recall@K:", round(recall, 2))
+    total_precision += precision
+    total_recall += recall
+
+    print("\nQuestion:", question)
+    print("Retrieved:", retrieved_ids)
+    print("Relevant:", relevant_ids)
+    print("Relevant Retrieved:", list(relevant_retrieved))
+    print(f"Precision@{k}: {precision:.2f}")
+    print(f"Recall@{k}: {recall:.2f}")
+
+# Calculate average scores
+number_of_questions = len(relevance_dataset)
+
+average_precision = total_precision / number_of_questions
+average_recall = total_recall / number_of_questions
+
+print("\n===== FINAL RESULTS =====")
+print(f"Average Precision@{k}: {average_precision:.2f}")
+print(f"Average Recall@{k}: {average_recall:.2f}")
