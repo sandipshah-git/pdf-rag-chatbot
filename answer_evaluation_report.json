@@ -1,0 +1,102 @@
+[
+    {
+        "question": "Why did Alice follow the White Rabbit?",
+        "answer": "Based on the provided context, Alice ran after the White Rabbit because she was \"burning with curiosity\" after seeing it take a watch out of its waistcoat-pocket, realizing she had never before seen a rabbit with either a waistcoat-pocket or a watch.",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\nREASON: The generated answer accurately reflects the information provided in the context (Page 3), explaining that Alice followed the White Rabbit due to burning curiosity after seeing it take a watch from its waistcoat-pocket. All statements are fully supported by the text, directly answer the question, and the context provides enough information to do so.",
+        "retrieved_chunks": [
+            "page_59_recursive_3",
+            "page_3_recursive_1",
+            "page_14_recursive_2"
+        ]
+    },
+    {
+        "question": "What did Alice notice about the White Rabbit?",
+        "answer": "Based on the provided context, Alice noticed that the White Rabbit took a watch out of its waistcoat-pocket and looked at it (having never before seen a rabbit with either a waistcoat-pocket or a watch).",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\nREASON: The provided context explicitly mentions that Alice noticed the White Rabbit taking a watch out of its waistcoat-pocket, noting that she had never seen a rabbit with a waistcoat-pocket or a watch before (as well as hearing it speak). The generated answer accurately reflects these details from the text.",
+        "retrieved_chunks": [
+            "page_14_recursive_2",
+            "page_3_recursive_1",
+            "page_59_recursive_3"
+        ]
+    },
+    {
+        "question": "What did Alice find inside the rabbit hole?",
+        "answer": "Based on the provided context, as Alice fell down the well/rabbit-hole, she noticed that the sides were filled with cupboards and book-shelves, with maps and pictures hung upon pegs. She also took down a jar from one of the shelves, which was labelled 'ORANGE MARMALADE' (though it was empty).",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\n\nREASON: \n- FAITHFULNESS: All details mentioned in the generated answer (cupboards, bookshelves, maps, pictures, and the empty jar of orange marmalade) are directly supported by the provided text.\n- ANSWER RELEVANCE: The generated answer directly addresses what Alice found inside the rabbit-hole/well.\n- COMPLETENESS: The answer includes the specific items found along the walls and the jar of orange marmalade as detailed in the source text.\n- CONTEXT SUFFICIENCY: The provided context contains specific descriptions of what Alice encountered as she went down the rabbit-hole.",
+        "retrieved_chunks": [
+            "page_2_recursive_2",
+            "page_3_recursive_2",
+            "page_3_recursive_1"
+        ]
+    },
+    {
+        "question": "Why did Alice drink from the mysterious bottle?",
+        "answer": "Based on the provided context, Alice drank from the bottle because it was not marked \"poison,\" and after venting to taste it, she found that it tasted very nice (having a mixed flavor of cherry-tart, custard, pine-apple, roast turkey, toffee, and hot buttered toast).",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\nREASON: The provided context directly states that Alice drank from the bottle because she checked to make sure it was not marked \"poison,\" tasted it, and found that it was very nice. The generated answer accurately reflects these details from the text and directly addresses the question using sufficient context.",
+        "retrieved_chunks": [
+            "page_5_recursive_1",
+            "page_5_recursive_2",
+            "page_29_recursive_2"
+        ]
+    },
+    {
+        "question": "What happened after Alice drank from the bottle?",
+        "answer": "After Alice drank from the bottle, she had a curious feeling of shutting up like a telescope until she was only ten inches high.",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\nREASON: The generated answer accurately reflects the text by stating that Alice felt like she was shutting up like a telescope and shrank to ten inches high after finishing the bottle. All information is directly supported by the provided context and fully answers the question.",
+        "retrieved_chunks": [
+            "page_5_recursive_1",
+            "page_5_recursive_2",
+            "page_29_recursive_2"
+        ]
+    },
+    {
+        "question": "What happened when Alice fell down the rabbit hole?",
+        "answer": "She came down upon a heap of sticks and dry leaves, and the fall was over. She was not a bit hurt, jumped up to her feet, looked up to see it all dark overhead, and saw another long passage with the White Rabbit still in sight, hurrying down it.",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\nREASON: \n- Faithfulness: All claims in the generated answer (landing on sticks and leaves, not being hurt, getting up, seeing it dark overhead, and seeing another long passage with the White Rabbit hurrying down it) are directly supported by the provided text on page 4.\n- Answer Relevance: The answer directly addresses what happened when Alice fell down the rabbit hole.\n- Completeness: The answer captures the key events that immediately followed her fall based on the provided text.\n- Context Sufficiency: The provided context contains specific details about the conclusion of her fall and what she encountered immediately afterward.",
+        "retrieved_chunks": [
+            "page_3_recursive_1",
+            "page_2_recursive_2",
+            "page_4_recursive_2"
+        ]
+    },
+    {
+        "question": "What did Alice find on the glass table?",
+        "answer": "Based on the provided context, Alice found a tiny golden key on the glass table.",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\nREASON: The generated answer directly and accurately states that Alice found a tiny golden key on the glass table, which is fully supported by the provided text (\"there was nothing on it except a tiny golden key\").",
+        "retrieved_chunks": [
+            "page_4_recursive_3",
+            "page_29_recursive_2",
+            "page_5_recursive_3"
+        ]
+    },
+    {
+        "question": "What did the little golden key unlock?",
+        "answer": "Based on the provided context, the little golden key unlocked the little door about fifteen inches high behind the low curtain (which led into a small passage and eventually to the garden).",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Sufficient\n\nREASON: \n- FAITHFULNESS: The generated answer accurately reflects the details from the text (that the key unlocked the little door about fifteen inches high behind the curtain, which led to a small passage and the garden).\n- ANSWER RELEVANCE: The answer directly and clearly addresses what the little golden key unlocked.\n- COMPLETENESS: The answer captures all the relevant details mentioned in the text regarding what the key unlocked.\n- CONTEXT SUFFICIENCY: The provided context contains explicit details regarding what the key unlocked (the small door leading to the passage and the garden).",
+        "retrieved_chunks": [
+            "page_4_recursive_3",
+            "page_6_recursive_3",
+            "page_34_recursive_3"
+        ]
+    },
+    {
+        "question": "Why did Alice cry after growing larger?",
+        "answer": "Based on the provided context, the text does not state that Alice cried after growing larger; it only states that she felt \"unhappy\" because it was very uncomfortable and there seemed to be no chance of her ever getting out of the room again.",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Insufficient\nREASON: The generated answer correctly notes that the provided context does not mention Alice crying (only feeling unhappy/uncomfortable), which directly addresses the premise of the user's question using only the provided text. The context is insufficient to explain *why* she cried because it never mentions her crying in the first place.",
+        "retrieved_chunks": [
+            "page_15_recursive_2",
+            "page_53_recursive_1",
+            "page_23_recursive_3"
+        ]
+    },
+    {
+        "question": "What happened when Alice entered the garden?",
+        "answer": "Based on the provided context, there is no information about what happened when Alice entered the garden.",
+        "evaluation": "FAITHFULNESS: Yes\nANSWER RELEVANCE: Yes\nCOMPLETENESS: Yes\nCONTEXT SUFFICIENCY: Insufficient\nREASON: \n- Faithfulness: The generated answer correctly states that the context does not mention what happened when Alice entered the garden.\n- Answer Relevance: It directly addresses the user's question based on the limitations of the provided text.\n- Completeness: The answer includes all available information from the context regarding the question (which is none).\n- Context Sufficiency: The retrieved context mentions Alice wanting to get into the garden and heading toward the garden door, but it never actually describes her entering the garden or what happened after doing so.",
+        "retrieved_chunks": [
+            "page_15_recursive_4",
+            "page_23_recursive_3",
+            "page_6_recursive_3"
+        ]
+    }
+]
